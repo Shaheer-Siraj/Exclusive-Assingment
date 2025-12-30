@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family:"Lato", sans-serif ;
+
+}
+.first{
+    display: flex;
+    background-color: black;
+    color: #FAFAFA;
+    justify-content: space-between;
+     margin-bottom: 20px;
+    
+   
+    
+}
+.first button{
+    border: none;
+    outline: none;
+    background-color: black;
+    color: #FAFAFA;
+    
+}
+.head1{
+    display: flex;
+    padding: 12px 300px;
+     font-weight: 200px;
+     font-size: 14px;
+     justify-content: center;
+     align-items: center;
+}
+.first select{
+    margin-right: 30px;
+    /* margin-top: ; */
+    background-color: black;
+    color:#FAFAFA;
+border: none;
+}
+ .second{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 135px;
+     margin-top: 20px;
+     margin-bottom: 30px;
+    /* gap: 100px; */
+    
+}
+.second .searchbar{
+    background-color: #FAFAFA;
+}
+.second a {
+    text-decoration: none;
+    color: black;
+}
+
+.second nav{
+    display: flex;
+    gap: 48px;
+}
+.searchbar{
+    display: flex;
+    gap: 16px;
+    padding:20px 10px ;
+
+}
+.searchbar div{
+    padding: 0 10px;
+}
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input {
+    padding: 10px 40px 10px 10px; 
+    font-size: 16px;
+}
+
+.input-wrapper .icon {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    height: 18px;        
+    /* object-fit: contain; */
+    /* pointer-events: none; */
+}
+.cart{
+    position: absolute;
+}
+.icons{
+display: flex;
+gap: 20px;
+
+/* }
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* icons ke beech space */
+}
+
+/* .icons img {
+    width: 25px;
+    height: 25px;
+} */ */
+.image{
+    padding: 20px 100px;
+}
+.Mainimage{
+    width: 1170px;
+height: 350px;
+background-color: #000000;
+margin: auto;
+/* padding-top: 400px; */
+/* padding: 100px 0px; */
+position: relative;
+
+}
+.Mainimage .logo{
+    position: absolute;
+    top: 58px;
+    left: 64px;
+    /* display: flex; */
+    align-items: center;
+    gap: 20px;
+    /* position: relative; */
+}
+.Mainimage .left .logo p{
+font-size: 18px;
+font-weight: 300;
+line-height: 24px;
+display: flex;
+color: #FAFAFA;
+
+}
+.Mainimage .left .heading {
+    color: #FAFAFA;
+    /* position: absolute; */
+    font-size: 22px;
+    letter-spacing: 4px;
+    /* top: 120px; */
+    /* left: 70px; */
+}
+.Mainimage .left .heading button{
+    border: 1px solid white;
+    margin-top: 10px;
+    transition: all 0.5 ease-in-out;
+}
+.Mainimage .left .heading button:hover{
+    color: black;
+background-color: white;
+transform: translate(0.2)
+}
+button{
+    width: 113px;
+    height: 28px;
+    gap: 8x;
+    background-color: #000000;
+    color: #FAFAFA;
+    border: none;
+}
+button img{
+    padding: 4px;
+    
+}
+
+.right .img{
+    display: flex;
+    justify-content: end;
+    padding: 22px 18px;
+}
+
+:root{
+    --primary-color: #DB4444;
+    --text-color: #000000;
+    --secondary-color: #F5F5F5;
+    --text-light: #FAFAFA;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+}
+
+.discountSection{
+    padding: 50px 135px;
+}
+
+.discountSection .sectionHeader .leftSection .headingSec .date{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.discountSection .sectionHeader .leftSection .headingSec .date .borderSection{
+    width: 20px;
+    height: 40px;
+    background-color: var(--primary-color);
+    border-radius: 4px;
+}
+
+.discountSection .sectionHeader .leftSection .headingSec .date h6{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.discountSection .sectionHeader .leftSection .headingSec .headingCont{
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.discountSection .sectionHeader .leftSection .headingSec{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.discountSection .sectionHeader .leftSection .countdown{
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.countdown .remaining h6{
+    font-size: 14px;
+}
+
+.countdown .remaining h5{
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.countdown .seprator{
+    font-size: 32px;
+    padding-top: 15px;
+    color: var(--primary-color);
+}
+
+.sectionHeader .leftSection{
+    display: flex;
+    gap: 90px;
+    align-items: flex-end;
+}
+
+.sectionHeader .rightSection .sliderBtn{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+.sectionHeader .rightSection .sliderBtn:hover{
+    opacity: 0.8;
+    transform: scale(1.08);
+}
+
+.sectionHeader .rightSection{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.discountSection .sectionHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.discountSection .sectionBody .cardContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.discountSection .sectionBody .cardContainer .productCard{
+    width: calc((100% - 105px) / 4);
+    flex-shrink: 0;
+}
+
+.cardContainer .productCard .imgContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 100%;
+    background-color: var(--secondary-color);
+    height: 300px;
+    position: relative;
+}
+
+.imgContainer .discount{
+    font-size: 14px;
+    color: var(--text-light);
+    padding: 3px 8px;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+.imgContainer .actionBtns .actionBtn{
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+}
+
+.imgContainer .actionBtns{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.imgContainer .addToCart{
+    font-size: 18px;
+    color: #FFFFFF;
+    padding: 10px 0;
+    text-align: center;
+    background-color: #000000;
+    position: absolute;
+    bottom: -47px;
+    width: 100%;
+    transition: all 0.4s ease-in-out;
+}
+
+.productCard:hover .imgContainer .addToCart{
+    bottom: 0;
+}
